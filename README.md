@@ -188,6 +188,7 @@ Resources for API providers and consumers of webhooks.
 - [REST Hooks](http://resthooks.org/) - A collection of patterns that treat webhooks like subscriptions
 - [Svix](https://www.svix.com/) - Webhook sending platform (webhooks as a service)
 - [Svix Playground](https://www.svix.com/play/) - Svix version of RequestBin
+- [Spiderhash](https://spiderhash.io/) - Webhook inspection and debugging tool for capturing, replaying, and troubleshooting webhook payloads
 - [Ultrahook](http://www.ultrahook.com/) - Receive webhooks on localhost
 - [Vedika API](https://vedika.io) - Vedic astrology API with webhook support
 - [WebhookApp](https://webhookapp.com/) - Test, debug, proxy and replay webhooks
